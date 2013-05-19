@@ -4,5 +4,10 @@
 <font size=2>[http://files.minecraftforge.net](http://files.minecraftforge.net)</font>
 
 **Installation**<br>
-1. Install Forge.<br>
-2. Unzip this mod's jar file into the <font color=red>coremods</font> folder of Minecraft.
+<font size=2>\- Install Forge.<br>
+\- Unzip this mod's jar file into the <font color=red>coremods</font> folder of Minecraft.</font>
+
+
+**Changelog**<br>
+<font size=2>\(1.5.1 / 19-5-2013\)<br>
+\- Initial upload</font>
