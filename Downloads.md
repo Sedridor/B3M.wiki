@@ -1,1 +1,1 @@
-[DOWNLOAD](https://github.com/Sedridor/B3M/master/bin/ВращениеЗемли-1.5.1.jar?raw=true) Вращение Земли Майнкрафтская (Time Mod) for Minecraft 1.5.1
+[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.1.zip) Вращение Земли Майнкрафтская (Time Mod) for Minecraft 1.5.1
