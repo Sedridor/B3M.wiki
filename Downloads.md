@@ -11,7 +11,7 @@
 ```python
 1.6.4-1.7.2
 - Install Forge.
-- Unzip this mod\`s jar file into the "mods"\ folder of Minecraft.
+- Unzip this mod`s jar file into the "mods"\ folder of Minecraft.
 ```
 ```javascript
 1.4.7-1.5.2
