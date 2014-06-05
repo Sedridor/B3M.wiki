@@ -1,18 +1,35 @@
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.2-02.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.2**<br>
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.1-02.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.1**<br>
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.4.7.zip?raw=true) Вращение Земли Майнкрафтская for Minecraft 1.4.7**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.2-01.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.2**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.6.4-01.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.6.4**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.2-07.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.2**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.1-04.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.1**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.4.7-04.zip?raw=true) Вращение Земли Майнкрафтская for Minecraft 1.4.7**<br>
 
 **<font size=4 color=red>MinecraftForge required!</font>**<br>
 <font size=2>[http://files.minecraftforge.net](http://files.minecraftforge.net)</font>
 
 **Installation**<br>
-<font size=2>\- Install Forge.<br>
+<font size=2>
+1.6.4-1.7.2<br>\- Install Forge.<br>
+\- Unzip this mod's jar file into the <font color=red>mods</font> folder of Minecraft.</font>
+1.4.7-1.5.2<br>\- Install Forge.<br>
 \- Unzip this mod's jar file into the <font color=red>coremods</font> folder of Minecraft.</font>
 
 **Changelog**<br>
+<font size=2>\(1.4.7-1.7.2 / 5-6-2014\)<br>
+\- Rewritten to ensure much higher accuracy<br>
+\- Time scale setting is now saved per world<br>
+   Config file setting is only used when starting new worlds<br>
+<font size=2>\(1.7.2 / 5-6-2014\)<br>
+\- Updated to 1.7.2<br>
+\- Requires MinecraftForge-1.7.2-10.12.1.1060+<br>
+<font size=2>\(1.6.4 / 5-6-2014\)<br>
+\- Updated to 1.6.4<br>
+\- Requires MinecraftForge-1.6.4-9.11.1.964+<br>
 <font size=2>\(1.5.2 / 19-5-2013\)<br>
 \- Updated to 1.5.2 and for SMP<br>
 \- Requires MinecraftForge-7.7.2-700+<br>
 <font size=2>\(1.5.1 / 19-5-2013\)<br>
 \- Initial upload<br>
 \- Requires MinecraftForge-7.7.1-656+</font>
+<font size=2>\(1.4.7 / 5-6-2014\)<br>
+\- Requires MinecraftForge-1.4.7<br>
