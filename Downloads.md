@@ -35,6 +35,6 @@
 \- Requires MinecraftForge-7.7.2-700+<br>
 <font size=2>\[1.5.1 / 19-5-2013\]<br>
 \- Initial upload<br>
-\- Requires MinecraftForge-7.7.1-656+</font>
+\- Requires MinecraftForge-7.7.1-656+<br>
 <font size=2>\[1.4.7 / 5-6-2014\]<br>
-\- Requires MinecraftForge-1.4.7<br>
+\- Requires MinecraftForge-1.4.7</font>
