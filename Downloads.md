@@ -7,14 +7,13 @@
 **<font size=4 color=red>MinecraftForge required!</font>**<br>
 <font size=2>[http://files.minecraftforge.net](http://files.minecraftforge.net)</font>
 
-**Installation**<br>
-1.6.4-1.7.2<br>
+**Installation**
+1.6.4-1.7.2
 ```
 - Install Forge.
 - Unzip this mod's jar file into the <font color=red>mods</font> folder of Minecraft.
 ```
-<br>
-1.4.7-1.5.2<br>
+1.4.7-1.5.2
 ```
 - Install Forge.
 - Unzip this mod's jar file into the <font color=red>coremods</font> folder of Minecraft.
