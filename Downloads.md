@@ -12,6 +12,7 @@
 ######1.6.4-1.7.2<br>
 \- Install Forge.<br>
 \- Unzip this mod's jar file into the <font color=red>mods</font> folder of Minecraft.</font><br>
+<font size=1>
 ######1.4.7-1.5.2<br>
 \- Install Forge.<br>
 \- Unzip this mod's jar file into the <font color=red>coremods</font> folder of Minecraft.</font>
