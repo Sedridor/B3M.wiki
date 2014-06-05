@@ -24,17 +24,17 @@
 \- Rewritten to ensure much higher accuracy<br>
 \- Time scale setting is now saved per world<br>
    Config file setting is only used when starting new worlds<br>
-<font size=2>\(1.7.2 / 5-6-2014\)<br>
+<font size=2>\[1.7.2 / 5-6-2014\]<br>
 \- Updated to 1.7.2<br>
 \- Requires MinecraftForge-1.7.2-10.12.1.1060+<br>
-<font size=2>\(1.6.4 / 5-6-2014\)<br>
+<font size=2>\[1.6.4 / 5-6-2014\]<br>
 \- Updated to 1.6.4<br>
 \- Requires MinecraftForge-1.6.4-9.11.1.964+<br>
-<font size=2>\(1.5.2 / 19-5-2013\)<br>
+<font size=2>\[1.5.2 / 19-5-2013\]<br>
 \- Updated to 1.5.2 and for SMP<br>
 \- Requires MinecraftForge-7.7.2-700+<br>
-<font size=2>\(1.5.1 / 19-5-2013\)<br>
+<font size=2>\[1.5.1 / 19-5-2013\]<br>
 \- Initial upload<br>
 \- Requires MinecraftForge-7.7.1-656+</font>
-<font size=2>\(1.4.7 / 5-6-2014\)<br>
+<font size=2>\[1.4.7 / 5-6-2014\]<br>
 \- Requires MinecraftForge-1.4.7<br>
