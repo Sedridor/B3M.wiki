@@ -12,7 +12,8 @@
 ```
 - Install Forge.
 - Unzip this mod's jar file into the <font color=red>mods</font> folder of Minecraft.
-```<br>
+```
+<br>
 1.4.7-1.5.2<br>
 ```
 - Install Forge.
