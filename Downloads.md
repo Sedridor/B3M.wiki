@@ -13,10 +13,10 @@
 - Install Forge.
 - Unzip this mod's jar file into the "mods" folder of Minecraft.
 ```
-```javascript
+```
 1.4.7-1.5.2
 - Install Forge.
-- Unzip this mod\'s jar file into the "coremods" folder of Minecraft.
+- Unzip this mod's jar file into the "coremods" folder of Minecraft.
 ```
 
 **Changelog**<br>
