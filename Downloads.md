@@ -1,6 +1,6 @@
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.2-01.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.2**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.2-05.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.2**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.6.4-01.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.6.4**<br>
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.2-07.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.2**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.2-08.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.2**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.1-04.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.1**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.4.7-04.zip?raw=true) Вращение Земли Майнкрафтская for Minecraft 1.4.7**<br>
 
@@ -20,6 +20,9 @@
 ```
 
 **Changelog**<br>
+<font size=2>\[1.5.2/1.7.2 / 7-6-2014\]<br>
+\- The sun's declination can now vary<br>
+\- Variable day/night ratios<br>
 <font size=2>\[1.4.7-1.7.2 / 5-6-2014\]<br>
 \- Rewritten to ensure much higher accuracy<br>
 \- Time scale setting is now saved per world<br>
