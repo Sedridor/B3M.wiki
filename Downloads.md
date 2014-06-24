@@ -1,3 +1,4 @@
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.9-01.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.10**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.2-07.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.2**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.6.4-06.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.6.4**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.2-09.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.2**<br>
@@ -9,7 +10,7 @@
 
 **Installation**
 ```
-1.6.4-1.7.2
+1.6.4-1.7.10
 - Install Forge.
 - Unzip this mod's jar file into the "mods" folder of Minecraft.
 ```
@@ -20,6 +21,8 @@
 ```
 
 **Changelog**<br>
+<font size=2>\[1.7.10 / 24-6-2014\]<br>
+\- Updated to 1.7.10<br>
 <font size=2>\[1.5.2-1.7.2 / 14-6-2014\]<br>
 \- Some fixes<br>
 <font size=2>\[1.5.2/1.7.2 / 7-6-2014\]<br>
