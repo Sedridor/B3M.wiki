@@ -1,4 +1,4 @@
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.9-01.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.10**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.9-02.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.10**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.2-07.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.2**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.6.4-06.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.6.4**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.5.2-09.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.5.2**<br>
@@ -21,6 +21,12 @@
 ```
 
 **Changelog**<br>
+<font size=2>\[1.7.10 / 20-7-2014\]<br>
+\- Beds now adjust to variable daylight length<br>
+\- Added option to sync with system time<br>
+\- Text display size can now be bigger<br>
+\- Added option to display calendar date<br>
+\- New worlds can now start in daylight<br>
 <font size=2>\[1.7.10 / 24-6-2014\]<br>
 \- Updated to 1.7.10<br>
 <font size=2>\[1.5.2-1.7.2 / 14-6-2014\]<br>
