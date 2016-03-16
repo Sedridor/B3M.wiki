@@ -24,7 +24,6 @@
 **Changelog**<br>
 <font size=2>\[1.8.9 / 14-3-2016\]<br>
 \- Updated to 1.8.9<br>
-\- Requires MinecraftForge-1.8.9-11.15.1.1764+<br>
 <font size=2>\[1.7.10 / 27-7-2014\]<br>
 \- Fixed an issue with the vignette<br>
 \- Fix for dawn shifting below 0 when starting new worlds with variable day lengths turned off<br>
