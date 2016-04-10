@@ -1,4 +1,4 @@
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.9-05.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.9**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.9-06.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.9**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.8.9-02.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.8.9**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.9-05.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.10**<br>
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.2-07.zip?raw=true) Вращение Земли Майнкрафтская (Time-speed Mod) for Minecraft 1.7.2**<br>
@@ -23,9 +23,12 @@
 ```
 
 **Changelog**<br>
-<font size=2>[1.9 / 2-4-2016\]<br>
+<font size=2>\[1.9 / 10-4-2016\]<br>
+\- Fixed issue with StorageDrawers<br>
+\- Fixed moon texture<br>
+<font size=2>\[1.9 / 2-4-2016\]<br>
 \- Fixed for Forge 1805+<br>
-<font size=2>[1.9/1.8.9/1.7.10 / 29-3-2016\]<br>
+<font size=2>\[1.9/1.8.9/1.7.10 / 29-3-2016\]<br>
 \- Added compatibility with shaders<br>
 \- New textures for sun and moon (only visible with no resource pack active)<br>
 \- Various fixes and improvements<br>
