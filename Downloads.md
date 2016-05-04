@@ -23,6 +23,8 @@
 ```
 
 **Changelog**<br>
+<font size=1>\[1.9/1.8.9/1.7.10 - 17-4-2016\]<br>
+\- Fixed time syncing code<br>
 <font size=2>\[1.9/1.8.9/1.7.10 - 17-4-2016\]<br>
 \- More fixes<br>
 <font size=2>\[1.9 - 10-4-2016\]<br>
