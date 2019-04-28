@@ -19,12 +19,12 @@ Gets the current time multiplier.
 Calculates the time of dawn for a specified world time. Used by WorldServer to determine the time for wakeAllPlayers().
 ##
 **`float ModAPI.getLatitude()`**
-*return*  latitude in degrees
+*returns latitude in degrees*
 
 Gets the latitude for which to simulate the sun and moon in the sky.
 ##
 **`float ModAPI.getLocalOffset()`**
-*return*  latitude in degrees
+*returns latitude in degrees*
 
 Gets the longitude offset from the center of local timezone for which to simulate the sun and moon in the sky.
 ##
@@ -41,7 +41,7 @@ Sets the longitude offset from the center of local timezone for which to simulat
 Must be invoked from server.
 ##
 **`boolean ModAPI.getDaylightSaving()`**
-*return*  isActive
+*returns isActive*
 
 Determines whether the daylight saving feature is active.
 ##
