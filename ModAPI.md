@@ -24,7 +24,7 @@ Calculates the time of dawn for a specified world time. Used by WorldServer to d
 Gets the latitude for which to simulate the sun and moon in the sky.
 ##
 **`float ModAPI.getLocalOffset()`**
-*returns latitude in degrees*
+*returns longitude offset in degrees*
 
 Gets the longitude offset from the center of local timezone for which to simulate the sun and moon in the sky.
 ##
