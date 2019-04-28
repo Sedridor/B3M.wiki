@@ -1,4 +1,4 @@
-Import `sedridor.B3M.api.B3MAPI`.
+Import **`sedridor.B3M.api.B3MAPI`**.
 
 ## Methods
 **`B3MAPI.setTimeMultiplier(int multiplicator)`**
@@ -8,7 +8,7 @@ Sets the time multiplier. Must be between -20 and 72.
 * Values above 1 slow down the speed of time by multiples of the Minecraft default, i.e. 3 means that it takes 3 times longer for a day to pass
 * 0 freezes time, -1 and 1 are equal to Minecraft default
 
-Must be invoked from server.
+*Must be invoked from server.*
 ##
 **`int B3MAPI.getTimeMultiplier()`**
 
@@ -16,16 +16,16 @@ Gets the current time multiplier.
 ##
 **`B3MAPI.setTimeMultiplierRaw(int multiplicator)`**
 
-Sets the time multiplier temporarily. Must be between -2000 and 720.
+Sets the time multiplier temporarily. Must be between -2000 and 72.
 Will not be saved across sessions.
 
 *Must be invoked from server.*
 ##
-**`int B3MAPI.resetTimeMultiplier()`**
+**`B3MAPI.resetTimeMultiplier()`**
 
 Resets the time multiplier back after using B3MAPI.setTimeMultiplierRaw().
 
-Must be invoked from server.
+*Must be invoked from server.*
 ##
 **`long B3MAPI.getDawnTime(World world, long worldTime)`**
 
@@ -63,6 +63,22 @@ Determines whether the daylight saving feature is active.
 Activates or deactivates the gradual addition of an hour throughout the year.
 
 *Must be invoked from server.*
+##
+**`float B3MAPI.getDefaultSunSize()`**
+
+Gets the size of the sun.
+##
+**`B3MAPI.setDefaultSunSize(float size)`**
+
+Sets the size of the sun. Must be between 10.0F and 40.0F.
+##
+**`float B3MAPI.getDefaultMoonSize()`**
+
+Gets the size of the moon.
+##
+**`B3MAPI.setDefaultMoonSize(float size)`**
+
+Sets the size of the moon. Must be between 10.0F and 40.0F.
 ##
 **`World B3MAPI.getWorld()`**
 
@@ -109,7 +125,7 @@ Changes the day/night cycle to be 1 hour long and to simulate the sun/moon as if
     {
         if (Loader.isModLoaded("B3M"))
         {
-            // Resets it back to what it was before using setTimeMultiplierRaw(500)
+            // Resets it back to what it was before setTimeMultiplierRaw(500) was used
             B3MAPI.resetTimeMultiplier();
             ...
         }
