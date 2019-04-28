@@ -1,9 +1,6 @@
-## Setup
-Add the B3M-dev.jar to your libraries (and libs folder) to start using the API.
-
 Import `sedridor.B3M.api.ModAPI`.
 
-## API Methods
+## Methods
 
 `ModAPI.setTimeMultiplier(int multiplicator)`
 
@@ -51,12 +48,15 @@ Activates or deactivates the gradual addition of an hour throughout the year.
 `World ModAPI.getWorld()`
 
 Gets the active world object.
-***
+****
 `boolean ModAPI.isModEnabled()`
 
 Determines whether the mod is active.
 ***
 ## Examples
+    import sedridor.B3M.api.ModAPI;
+
+    ...
 
     @EventHandler
     public void serverStarting(FMLServerStartingEvent event)
