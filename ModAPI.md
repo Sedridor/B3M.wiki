@@ -51,6 +51,7 @@ Determines whether the daylight saving feature is active.
 Activates or deactivates the gradual addition of an hour throughout the year.
 
 Must be invoked from server.
+##
 ***
 **`World ModAPI.getWorld()`**
 
