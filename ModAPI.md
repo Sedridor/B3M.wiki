@@ -5,9 +5,9 @@ Import `sedridor.B3M.api.ModAPI`.
 `ModAPI.setTimeMultiplier(int multiplicator)`
 
 Sets the time multiplier. Must be between -20 and 72.
-- Values below -1 increase the speed of time, i.e. -5 speeds up days to be 5 times faster
-- Values above 1 slow down the speed of time by multiples of the Minecraft default, i.e. 3 means that it takes 3 times longer for a day to pass
-- 0 freezes time, -1 and 1 are equal to Minecraft default
+* Values below -1 increase the speed of time, i.e. -5 speeds up days to be 5 times faster
+* Values above 1 slow down the speed of time by multiples of the Minecraft default, i.e. 3 means that it takes 3 times longer for a day to pass
+* 0 freezes time, -1 and 1 are equal to Minecraft default
 
 Must be invoked from server.
 ***
@@ -24,8 +24,8 @@ Calculates the time of dawn for a specified world time. Used by WorldServer to d
 
 Gets the latitude for which to simulate the sun and moon in the sky.
 ***
-`float ModAPI.getLocalOffset()`
-@return  latitude in degrees
+`**float ModAPI.getLocalOffset()**`
+@return  *latitude in degrees*
 
 Gets the longitude offset from the center of local timezone for which to simulate the sun and moon in the sky.
 ***
