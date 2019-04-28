@@ -14,6 +14,19 @@ Must be invoked from server.
 
 Gets the current time multiplier.
 ##
+**`B3MAPI.setTimeMultiplierRaw(int multiplicator)`**
+
+Sets the time multiplier temporarily. Must be between -2000 and 720.
+Will not be saved across sessions.
+
+*Must be invoked from server.*
+##
+**`int B3MAPI.resetTimeMultiplier()`**
+
+Resets the time multiplier back after using B3MAPI.setTimeMultiplierRaw().
+
+Must be invoked from server.
+##
 **`long B3MAPI.getDawnTime(World world, long worldTime)`**
 
 Calculates the time of dawn for a specified world time. Used by WorldServer to determine the time for wakeAllPlayers().
@@ -32,13 +45,13 @@ Gets the longitude offset from the center of local timezone for which to simulat
 
 Sets the latitude for which to simulate the sun and moon in the sky.
 
-Must be invoked from server.
+*Must be invoked from server.*
 ##
 **`B3MAPI.setLocalOffset(float degrees)`**
 
 Sets the longitude offset from the center of local timezone for which to simulate the sun and moon in the sky.
 
-Must be invoked from server.
+*Must be invoked from server.*
 ##
 **`boolean B3MAPI.getDaylightSaving()`**
 *returns isActive*
@@ -49,7 +62,7 @@ Determines whether the daylight saving feature is active.
 
 Activates or deactivates the gradual addition of an hour throughout the year.
 
-Must be invoked from server.
+*Must be invoked from server.*
 ##
 **`World B3MAPI.getWorld()`**
 
@@ -80,3 +93,26 @@ Determines whether the mod is active.
     }
 ```
 Changes the day/night cycle to be 1 hour long and to simulate the sun/moon as if viewed from Paris.
+##
+```java
+    public void startSleeping()
+    {
+        if (Loader.isModLoaded("B3M"))
+        {
+            // Speeds up time by factor of 500 temporarily
+            B3MAPI.setTimeMultiplierRaw(-500);
+            ...
+        }
+    }
+
+    public void stopSleeping()
+    {
+        if (Loader.isModLoaded("B3M"))
+        {
+            // Resets it back to what it was before using setTimeMultiplierRaw(500)
+            B3MAPI.resetTimeMultiplier();
+            ...
+        }
+    }
+```
+Change time multiplier temporarily.
