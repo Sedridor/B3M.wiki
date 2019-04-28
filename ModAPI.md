@@ -11,56 +11,57 @@ Sets the time multiplier. Must be between -20 and 72.
 
 Must be invoked from server.
 ***
-`int ModAPI.getTimeMultiplier()`
+**`int ModAPI.getTimeMultiplier()`**
 
 Gets the current time multiplier.
 ***
-`long ModAPI.getDawnTime(World world, long worldTime)`
+**`long ModAPI.getDawnTime(World world, long worldTime)`**
 
 Calculates the time of dawn for a specified world time. Used by WorldServer to determine the time for wakeAllPlayers().
 ***
-`float ModAPI.getLatitude()`
-
-*@return  latitude in degrees*
+**`float ModAPI.getLatitude()`**
+*return*  latitude in degrees
 
 Gets the latitude for which to simulate the sun and moon in the sky.
 ***
 **`float ModAPI.getLocalOffset()`**
-@return  *latitude in degrees*
+*return*  latitude in degrees
 
 Gets the longitude offset from the center of local timezone for which to simulate the sun and moon in the sky.
 ***
-`ModAPI.setLatitude(float degrees)`
+**`ModAPI.setLatitude(float degrees)`**
 
 Sets the latitude for which to simulate the sun and moon in the sky.
 
 Must be invoked from server.
 ***
-`ModAPI.setLocalOffset(float degrees)`
+**`ModAPI.setLocalOffset(float degrees)`**
 
 Sets the longitude offset from the center of local timezone for which to simulate the sun and moon in the sky.
 
 Must be invoked from server.
 ***
-`boolean ModAPI.getDaylightSaving()`
+**`boolean ModAPI.getDaylightSaving()`**
+*return*  isActive
 
 Determines whether the daylight saving feature is active.
 ***
-`ModAPI.setDaylightSaving(boolean active)`
+**`ModAPI.setDaylightSaving(boolean active)`**
 
 Activates or deactivates the gradual addition of an hour throughout the year.
 
 Must be invoked from server.
 ***
-`World ModAPI.getWorld()`
+**`World ModAPI.getWorld()`**
 
 Gets the active world object.
-****
-`boolean ModAPI.isModEnabled()`
+***
+**`boolean ModAPI.isModEnabled()`**
 
 Determines whether the mod is active.
 ***
 ## Examples
+```java
     import sedridor.B3M.api.ModAPI;
 
     ...
@@ -78,4 +79,5 @@ Determines whether the mod is active.
             ModAPI.setLocalOffset(-12.66F);
         }
     }
+```
 Changes the day/night cycle to be 1 hour long and to simulate the sun/moon as if viewed from Paris.
