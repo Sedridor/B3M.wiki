@@ -63,7 +63,7 @@ Size of sun texture.
 **`MoonSize: <10.0 to 40.0>`** *(default: 10.0)*
 
 Size of moon texture.
-###
+####
 
 **`ShowClock: <yes/no>`** *(default: yes)*
 
