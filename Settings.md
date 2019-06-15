@@ -12,11 +12,11 @@ How much slower time goes, relative to normal Minecraft. Must be between -20 and
 
 Makes the game run on real time.
 ##
-**`StartDate: <d-m-y>`** (default: 1-1-1)
+**`StartDate: <d-m-y>`** *(default: 1-1-1)*
 
 Date a newly created world starts on.
 ##
-**`DawnSunAngle: <-10.0 to 10.0>`** (default: 2.5)
+**`DawnSunAngle: <-10.0 to 10.0>`** *(default: 2.5)*
 
 Bed wake-up occurs when sun is at this height angle, relative to horizon.
 ##
