@@ -1,1 +1,1 @@
-Welcome to the B3M wiki!
+Welcome to the Вращение Земли Майнкрафтская wiki!
