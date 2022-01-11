@@ -1,1 +1,1 @@
-Welcome to the Вращение Земли Майнкрафтская wiki!
+#Welcome to the Вращение Земли Майнкрафтская wiki!# 
