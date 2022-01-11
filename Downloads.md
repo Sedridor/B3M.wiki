@@ -1,6 +1,6 @@
 **[DOWNLOAD](https://minecraft.curseforge.com/projects/time-speed-mod/files) Вращение Земли Майнкрафтская for recent Minecraft versions**<br>
 
-##### **MinecraftForge required!** ([http://files.minecraftforge.net](http://files.minecraftforge.net))
+# **MinecraftForge required!** ([http://files.minecraftforge.net](http://files.minecraftforge.net))
 
 ## Downloads
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.18-01.zip?raw=true) for Minecraft 1.18**<br>
