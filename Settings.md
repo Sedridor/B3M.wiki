@@ -1,5 +1,4 @@
 To change multiplier: **`/B3M <-20 to 72>`**
-
 In-game command to change other settings: **`/B3M set <option> <value>`**
 
 ## Settings
