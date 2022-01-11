@@ -54,7 +54,6 @@ Sets the longitude offset from the center of local timezone for which to simulat
 *Must be invoked from server.*
 ##
 **`boolean B3MAPI.getDaylightSaving()`**
-*returns isActive*
 
 Determines whether the daylight saving feature is active.
 ##
@@ -70,7 +69,7 @@ Gets the size of the sun.
 ##
 **`B3MAPI.setDefaultSunSize(float size)`**
 
-Sets the size of the sun. Must be between 10.0F and 40.0F.
+Sets the size of the sun. Must be between 7.5F and 40.0F.
 ##
 **`float B3MAPI.getDefaultMoonSize()`**
 
@@ -78,7 +77,7 @@ Gets the size of the moon.
 ##
 **`B3MAPI.setDefaultMoonSize(float size)`**
 
-Sets the size of the moon. Must be between 10.0F and 40.0F.
+Sets the size of the moon. Must be between 7.5F and 40.0F.
 ##
 **`World B3MAPI.getWorld()`**
 
