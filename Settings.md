@@ -1,4 +1,5 @@
-In-game command: **`/B3M set <option> <value>`**.
+To change multiplier: **`/B3M <-20 to 72>`**.
+In-game command to change other settings: **`/B3M set <option> <value>`**
 
 ## Settings
 **`TimeMultiplier: <-20 to 72>`** *(default: 1)*
@@ -56,11 +57,11 @@ More realistic night lighting.
 
 Serene Seasons depend on B3M date.
 ##
-**`SunSize: <10.0 to 40.0>`** *(default: 10.0)*
+**`SunSize: <7.5 to 40.0>`** *(default: 10.0)*
 
 Size of sun texture.
 ##
-**`MoonSize: <10.0 to 40.0>`** *(default: 10.0)*
+**`MoonSize: <7.5 to 40.0>`** *(default: 10.0)*
 
 Size of moon texture.
 ***
