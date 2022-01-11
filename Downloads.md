@@ -3,8 +3,13 @@
 ##### **MinecraftForge required!** ([http://files.minecraftforge.net](http://files.minecraftforge.net))
 
 ## Downloads
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.12.2-15.zip?raw=true) for Minecraft 1.12.2** - *updated 14-6-2019*<br>
-**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.9-14.zip?raw=true) for Minecraft 1.7.10** - *updated 14-6-2019*<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.18-01.zip?raw=true) for Minecraft 1.18**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.17-01.zip?raw=true) for Minecraft 1.17.1**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.16.4-02.zip?raw=true) for Minecraft 1.16.4**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.15.2-02.zip?raw=true) for Minecraft 1.15.2**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.14.4-02.zip?raw=true) for Minecraft 1.14.4**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.12.2-15.zip?raw=true) for Minecraft 1.12.2**<br>
+**[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.7.9-14.zip?raw=true) for Minecraft 1.7.10**<br>
 
 ## Old Versions
 **[DOWNLOAD](https://github.com/Sedridor/B3M/blob/master/bin/B3M-1.9.4-07.zip?raw=true) for Minecraft 1.9.4 - 1.11**<br>
